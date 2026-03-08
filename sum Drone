@@ -1,0 +1,1123 @@
+The 10th International Competition of the 
+Military Technical College 
+(ICMTC 2026) 
+Lt. General Ibrahim Selim Award For Innovation  
+Details, Rules, and Format 
+Student teams are invited to compete and demonstrate their vehicles at the Unmanned 
+Aerial Vehicle Challenge held at the Military Technical College in 
+Kobry El-Kobba, Cairo, Egypt, on 11th – 16th July 2026 
+December 4th, 2025 
+The 10th International Competition of the 
+Military Technical College 
+Multi Rotors Challenge  
+(UAVC -9)  
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 3 of 33 
+Contents 
+Contents .................................................................................................................................................... 3 
+List of Figures ........................................................................................................................................... 5 
+Glossary and Abbreviations ...................................................................................................................... 6 
+1. Document Structure .............................................................................................................................. 7 
+2. Introduction ........................................................................................................................................... 7 
+2.1 Overview ......................................................................................................................................... 7 
+2.2 Objectives of the event .................................................................................................................... 7 
+3. Competition Overview .......................................................................................................................... 8 
+3.1 Context ............................................................................................................................................ 8 
+3.2 Generic mission tasks...................................................................................................................... 8 
+3.3 Schedule .......................................................................................................................................... 9 
+3.4 Engineering events .......................................................................................................................... 9 
+3.5 Eligibility and team structure ........................................................................................................ 10 
+3.6 Sponsorship of teams .................................................................................................................... 11 
+3.7 Costs and funding ......................................................................................................................... 11 
+4. Design and Operational Requirements ................................................................................................ 11 
+4.1 UAVC design requirements .......................................................................................................... 12 
+4.1.1 Airframe configuration and mass ........................................................................................... 12 
+4.1.2 Propulsion .............................................................................................................................. 12 
+4.1.3 Payload specification ............................................................................................................. 12 
+4.1.4 Payload carriage and delivery ................................................................................................ 12 
+4.1.5 Autonomy .............................................................................................................................. 12 
+4.1.6 Radio equipment .................................................................................................................... 12 
+4.1.7 Camera / Imaging system ....................................................................................................... 13 
+4.1.8 Location finder ....................................................................................................................... 13 
+4.1.9 Limits on use of Commercial off-the-Shelf (COTS) items .................................................... 13 
+4.2 Operational requirements .............................................................................................................. 14 
+4.2.1 Missions ................................................................................................................................. 14 
+4.2.2 Takeoff and landing ............................................................................................................... 14 
+4.2.3 Design mission range and endurance ..................................................................................... 14 
+4.2.4 Weather limitations ................................................................................................................ 14 
+4.2.5 Ground control station (GCS) ................................................................................................ 14 
+4.3 Safety and environmental requirements ........................................................................................ 15 
+4.3.1 Flight termination system (FTS) ............................................................................................ 15 
+4.3.2 Other design safety requirements ........................................................................................... 15 
+4.3.3 Operational safety requirements ............................................................................................ 15 
+4.3.4 Pilot qualifications ................................................................................................................. 16 
+4.3.5 Environmental impact ............................................................................................................ 16 
+4.3.6 Flight course .......................................................................................................................... 16 
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 4 of 33 
+4.3.7 Protest procedure ................................................................................................................... 16 
+5. Statement of Work .............................................................................................................................. 16 
+5.1 Competition stages ........................................................................................................................ 16 
+5.2 Deliverable Items Description ...................................................................................................... 18 
+5.2.1 Design Reports ....................................................................................................................... 18 
+5.2.2 Design Presentation ............................................................................................................... 18 
+5.2.3 Manufacturing Poster ............................................................................................................. 18 
+5.3 Demonstration Event..................................................................................................................... 18 
+5.3.1 Logistics ................................................................................................................................. 18 
+5.3.2 Scrutineering .......................................................................................................................... 19 
+5.3.3 Manufacturing assessment ..................................................................................................... 19 
+5.3.4 Certification flight test ........................................................................................................... 20 
+5.3.5 Flight demonstration missions ............................................................................................... 20 
+5.3.6 Safety of operations ............................................................................................................... 20 
+6. Adjudication and Scoring Criteria ...................................................................................................... 20 
+6.1 Overall scoring breakdown ........................................................................................................... 20 
+6.2 Flight demonstration for Multi Rotors Challenge: ........................................................................ 21 
+6.2.1 Mission 1: Remote Investigation Mission ............................................................................. 21 
+6.2.2 Mission 2: Reconnaissance and Airdrop Operation ............................................................... 22 
+Annex A Missions ................................................................................................................................... 24 
+A.1 Objective ...................................................................................................................................... 24 
+A.2 General Points .............................................................................................................................. 24 
+A.2.1 Takeoff .................................................................................................................................. 24 
+A.2.2 Landing ................................................................................................................................. 24 
+A.2.3 Navigation ............................................................................................................................. 24 
+A.2.4 Operating Height ................................................................................................................... 25 
+A.2.5 Timing ................................................................................................................................... 25 
+Annex B Document Templates and Guidance ........................................................................................ 26 
+B.1 Preliminary Design Review (PDR) submission ........................................................................... 26 
+B.2 Critical Design Review (CDR) Submission ................................................................................. 28 
+B.3 Flight Readiness Review (FRR) Submission ............................................................................... 30 
+Annex C Airfield/Flying Zone boundries ............................................................................................... 31 
+C.1 Sample Mission Map .................................................................................................................... 31 
+C.2 Target description ......................................................................................................................... 31 
+Annex D – Daily Schedule ...................................................................................................................... 33 
+ 
+  
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 5 of 33 
+ 
+List of Figures 
+ 
+Figure 1. UAVC Stages and Deliverables ................................................................................ 17 
+Figure 2. Mission Flight Boundary example. ........................................................................... 31 
+Figure 3. Target Dimensions. ................................................................................................... 31 
+Figure 4. Airfield Plan example. .............................................................................................. 32 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Glossary and Abbreviations 
+AGL 
+CDR 
+COTS 
+FRR 
+FSO 
+FTS 
+GCS 
+GPS 
+ISM 
+MTOW 
+PDR 
+VLOS 
+FRR 
+RC 
+UAV 
+VTOL 
+WP 
+IFF 
+Above Ground Level  
+Critical Design Review  
+Commercial off-the-shelf  
+Flight Readiness Review  
+Flight Safety Officer  
+Flight Termination System  
+Ground Control Station  
+Global Positioning System 
+Industrial, Scientific, and Medical 
+Maximum Take-off Weight 
+Preliminary Design Review 
+Visual line of sight 
+Flight Readiness Review 
+Radio Control  
+Unmanned Aerial Vehicle  
+Vertical Take-Off  Landing 
+Waypoint  
+If and only If 
+Cairo, EGYPT 
+Page 6 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+1. Document Structure  
+Section 2 
+Section 3  
+Section 4  
+Section 5 
+Section 6  
+Annex A 
+Annex B  
+Annex C  
+Annex D  
+The introduction and overview.  
+An overview of the competition, what is involved for participating teams, the 
+schedule of key activities, eligibility, and funding.  
+The requirement specification for the Unmanned Aerial Vehicles (UAV), with 
+sufficient information for teams to design and develop the system.  
+The statement of work for the competition, outlining what is required in each of 
+the stages, including the design review deliverables.  
+The adjudication and scoring criteria. This should help the teams in selecting and 
+designing their concept to maximize their score.  
+The representative missions to be flown, and around which the UAV is to be 
+designed.  
+Document templates and guidance for completion of the three design review 
+deliverables, the Preliminary Design Report (PDR), Critical Design Report 
+(CDR), and Flight Readiness Report (FRR). 
+Airfield/Flying Zone boundries. 
+Daily Schedule. 
+2. Introduction  
+2.1 Overview  
+The competition will engage university undergraduate/graduate students in the design, 
+construction, development, and demonstration of autonomous UAVs with a Maximum Takeoff 
+Weight (MTOW) of 10 Kg and operating within Visual Line of Sight (VLOS). The competition 
+awards, named in honor of the co-founder of the MTC, Lt. General Ibrahim Selim, aim to encourage 
+students at all levels of education to participate in teams and gain hands-on experience. Students 
+will experience how to work in an organized team and there will be roles for team members from 
+non-engineering disciplines such as business, management, media, etc. The system will be required 
+to operate automatically, performing a series of tasks such as area search, navigating waypoints, 
+accurately dropping payloads, and returning to base via a defined route.  
+2.2 Objectives of the event  
+The event has several objectives, in particular to:  
+• Provide an opportunity for students to learn practical aerospace engineering skills for 
+industry. 
+Cairo, EGYPT 
+Page 7 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• Provide a challenge to students in systems engineering of a complex system requiring them 
+to follow an industry-recognized engineering development lifecycle (design, development, 
+and demonstration) against the demanding mission requirements.  
+• Provide an opportunity for students to develop and demonstrate teamwork, leadership, and 
+commercial skills as well as technical competence.  
+• Enhance employment opportunities in the sector and foster inter-university collaboration in 
+the UAV technology area, and provide a forum for interdisciplinary research.  
+3. Competition Overview  
+3.1 Context  
+The competition is structured to replicate a real UAV design, development process, build, test 
+and demonstration. Deliverables have been carefully specified to maintain reasonable technical 
+accuracy, yet aiming to keep the workload manageable for student teams. There exist two different 
+divisions for the competition as there exist two main gategories of UAVs: fixed wing UAVs and 
+Multirotors UAVs. According to the platform of the UAV, each team will be allowed to only 
+compete in the corresponding division of the competition. 
+UAVC 2026
+Multi rotors Challenge
+Remote Investigation 
+Mission
+3.2 Generic mission tasks  
+reconnaissance and 
+airdrop Mission
+The competition is to design, build and demonstrate an autonomous multi rotors UAV to 
+perform some missions.  The competition seeks to test some characteristics, such as:  
+Cairo, EGYPT 
+Page 8 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• Accuracy of payload delivery to pre-determined points on the ground.  
+• The maximum mass of payload that can be safely transported in an allocated time.  
+• Shortest time to complete the payload delivery mission.  
+• Navigation accuracy via waypoint coordinates provided on the day.  
+• Object recognition, detection, and geo-location.  
+• The extent of automatic operations from take-off to landing.  
+• Safety, demonstrating safe design and flight operations throughout. 
+• Minimum environmental impact, notably noise levels and overall efficiency. 
+• Maximum payload / empty weight ratio.  
+3.3 Schedule  
+Key dates and activities are as follows:  
+Activity 
+2024 Rules provided to entrants 
+Date 
+4th December 2026 
+6th March 2026 
+Entries submitted to MTC 
+Complete Concept Stage & PDR Submission 
+Complete Detail Design Stage and CDR Submission 
+20th March 2026 
+Complete Manufacture,  Test, and FRR Submission 
+10th April 2026 
+22th May 2026 
+Acceptance from the Technical Committee 
+20th June 2026 
+Demonstration Event 
+11th– 16th July 2026 
+* Tentative dates: noting that adherence to deadlines is a prerequisite for next stage entry, and 
+the organizer retains the right to eliminate any team in the event who will not submit all required 
+deliverables on time.  
+3.4 Engineering events  
+The competition has been designed to give students exposure to several disciplines that they 
+will need in their engineering careers, and the requirement provides many engineering events. 
+Factors which the judges will be looking for include:  
+• A methodical systems engineering approach to identify the requirements, selection of 
+the concept with a design to meet those requirements, and then test to confirm that the 
+actual system meets the requirements in practice. 
+• An elegant and efficient design solution, supported by an appropriate depth of analysis 
+and modeling. 
+• Innovation in the approach to solving the engineering events. 
+Cairo, EGYPT 
+Page 9 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• Due to consideration of the safety and airworthiness requirements which must be 
+addressed from the early concept stage right through into the flying demonstration. 
+• Appreciation of the practical engineering issues and sound design principles essential 
+for a successful, robust, and reliable UAV; e.g. adequate strength and stiffness of key 
+structural components, alignment of control rods/mountings, servos specified 
+appropriately for the control loads, consideration given to maintenance, ease of repair in 
+the field. 
+• Construction quality, paying attention to good aerospace practice for such details as the 
+connection of control linkages, use of locknuts, security of wiring and connections, the 
+resilience of the airframe, and undercarriage. 
+• Good planning and teamwork; organizing the team to divide roles and responsibilities. 
+Good communication and planning will be essential to achieve a successful competitive 
+entry, on time and properly tested before the Demonstration Event. 
+• Autonomous operations; the UAV should ideally be able to operate automatically, 
+without pilot intervention from take-off to touchdown. 
+• A strong business proposition for your design, demonstrating a good commercial 
+understanding of how your design might be developed to generate revenue for an 
+operator.  
+• Attention to environmental impact, including minimizing noise, developing an efficient 
+aircraft design, which minimizes energy consumption, and attention to minimizing the 
+use of hazardous materials.  
+3.5 Eligibility and team structure  
+The competition is open to graduate / undergraduate students (18 years old) from any Egyptian 
+or overseas educational institutes. Each university is allowed to join the UAVC competition with up 
+to two teams. 
+Universities may form an alliance to enter a joint team. Industry specialists’ support may be 
+allowed where specific skills and knowledge are required outside the scope of the undergraduate 
+students. The extent of such support must be declared clearly in the CDR submission.  
+The numbers of members in each team will be entirely determined by the participating entity, 
+whilst having a set of defined performance objectives to achieve, is as much about the development 
+and demonstration of team-working skills.  
+The development team must consist of graduate and undergraduate students, which attend 
+universities full-time for at least one semester during the academic year. The team may have at most 
+1 graduate student participate during the academic year. While the team members who attend the 
+competition, and participate in Mission Demonstration event are limited to no more than 10 
+members per team (including up to 3 supporting staff, e.g. safety pilots or academic staff). Safety 
+Cairo, EGYPT 
+Page 10 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+pilots and academic staff must register for the competition and submit their official ID for security 
+clearance as well. 
+One member of the competition team will fill the role of team leader. This student will be the 
+primary point of contact for the judges. The team leader must submit all questions, comments, 
+statements, and deliverables. The judges must be immediately notified of any team leader change. 
+The assigned safety pilot for whom a safety pilot log is required can be either a student, the 
+advisor, or else. In the competition, each team can have has own safety pilot or request a competition 
+volunteer safety pilot.  
+3.6 Sponsorship of teams  
+Participating entities are encouraged to approach potential sponsors, at any time before or 
+during the competition, for both financial support and/or technical advice. Note that where technical 
+advice is received from sponsors, the judges will need to be sure that the students themselves have 
+undertaken by far the majority of the development work. Such sponsorship must be fully 
+acknowledged in the design review submissions.  
+3.7 Costs and funding  
+An entry fee of 7000 EGP for residents (700 USD for internationals) per team  
+(maximum 10 members). An extra fee of 700 EGP for residents (70 USD for internationals) per 
+person for any extra team members and up to 5 members is payable upon submission of an entry 
+form (Registration). This fee contributes towards the cost of putting on the Demonstration Event. It 
+is non-refundable if a team cannot participate in the Demonstration Event. MTC will not fund the 
+costs of the UAV design and development, nor the team attendance at the Demonstration event. 
+Any payments will be refunded ONLY in case of rejected teams.  
+4. Design and Operational Requirements  
+The UAV must be designed to perform up to three missions whilst being compliant with the 
+specification defined in this section. The term ‘must’ denotes a mandatory requirement; the term 
+‘should’ denotes a highly desirable requirement.  
+Where a paragraph is in italics and preceded by “Note:” this indicates a point of guidance or 
+clarification rather than a design requirement.  
+Cairo, EGYPT 
+Page 11 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+4.1 UAVC design requirements   
+4.1.1 Airframe configuration and mass  
+The teams’ main challenge is to optimize their airframe choice and design to achieve high 
+scores in the missions. For all airframes, the MTOW must not exceed 10 kg, including the 
+payload(s).  
+4.1.2 Propulsion  
+Only Electric motors are permitted for propulsion.  
+4.1.3 Payload specification  
+The teams are reponsible for providing the required payload. the teams must deliver the 
+payload safely to get the points assigned to the payload delivery.  
+Multi Rotors Challenge  
+The payload to be delivered by the UAV is a ground vehicle that is capable of performing a 
+50 meters ground trip. the heavier of the payload the more points the team will get. To make a 
+heavier payload, the team is allowed to load the ground vehicle with any type of Weight elements 
+that will increase the weight of the payload. the payload score for multi rotors Challenge will be 
+considered as follows: 
+�
+�𝑎𝑦𝑙𝑜𝑎𝑑 𝑠𝑐𝑜𝑟𝑒 = 10∗ 𝐶 
+�
+� = 𝑇𝑜𝑡𝑎𝑙 𝐺𝑟𝑜𝑢𝑛𝑑 𝑉𝑒ℎ𝑖𝑐𝑙𝑒 𝑊𝑒𝑖𝑔ℎ𝑡
+0.5 𝑘𝑔
+4.1.4 Payload carriage and delivery  
+The UAVs should be designed to carry and deliver the payloads onto a target area. A greater 
+weight of payloads delivered scores more points. The payloads could be deployed from the UAV 
+by either manual or automatic commands. Payload shall be delivered safely or there will be a 
+penality. It’s allowed for the UAVs to deploy the payloads during hovering. 
+4.1.5 Autonomy  
+The UAV should operate in a fully autonomous manner as far as practicable, including 
+automatic take-off and landing. UAVs that are manually operated, are permitted, although the 
+manual operation will be subjected to penalties. 
+4.1.6 Radio equipment  
+Radio equipment, including data and video links, must be capable of reliable operating ranges 
+of 1-2 km. Radio equipment providing control of the UAV and the Flight Termination System must 
+be ‘Spread Spectrum’ compliant on the Industrial, Scientific, and Medical (ISM) band, to allow 
+Cairo, EGYPT 
+Page 12 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+simultaneous testing of several UAV without interference. Evidence of compliance must be 
+presented in the CDR submission and at the scrutinizing. The radio equipment must include a RC 
+transmitter to allow the flight safety pilot to activate the flight termination system via the RC.  
+4.1.7 Camera / Imaging system  
+The UAV should carry a camera system and target recognition capability to undertake the 
+target search, location, and identification exercise. 
+4.1.8 Location finder  
+It is recommended that in the event of the UAV making an un-commanded departure and 
+landing outside of the designated landing area, the UAV makes an audible/visual warning to 
+improve ease of UAV location.  
+4.1.9 Limits on use of Commercial off-the-Shelf (COTS) items  
+UAV airframe and control systems must be designed from scratch, and not based upon 
+commercially available kits or systems. This is a qualifying rule, meaning that an entrant based on 
+a commercially available system will not be eligible for consideration. A bill of materials and costs 
+will be required as part of the design submission. Low-cost efficient solutions will score more points. 
+Teams may use COTS components that already exist at the university, but for which no receipts are 
+available.  An estimate of the price can be obtained by looking up part numbers or by the 
+manufacturer, and a screenshot of the price will suffice.  
+Teams must also demonstrate that the manufacture of the airframe and integration of the UAV 
+involves a significant proportion of effort from the students themselves, rather than being 
+substantially outsourced to a contractor.  
+Teams must use commercial batteris (in good conditions) rather than hand-made batteries. 
+Batteries should have clear and visible specifications and labels to pass safety and technical 
+inspections.  
+Cairo, EGYPT 
+Page 13 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+4.2 Operational requirements  
+4.2.1 Missions  
+two separate missions can be flown for the challenge, each testing different performance 
+characteristics of the UAV as follows: 
+Multi Rotors Challenge  
+Mission 1: Remote Investigation Mission 
+This mission is about using multiple types of equipments to perform more complicated missions. This 
+mission requires the usage of multirotor UAV to deliver a ground vehicle to perform a ground 
+mission. The UAV shall follow a certain path given by the judges in order to deliver the ground 
+vehicle. 
+Mission 2: Reconnaissance and Airdrop Operation 
+This mission is designed to test the ability of the teams to design the multirotor UAV than includes 
+an image recording and processing system to identify and locate the target area where the UAV will 
+deliver a ground vehicle safely. 
+4.2.2 Takeoff and landing  
+The UAV must be designed to take-off and land from within a 15 m side length square. The 
+UAV should be capable of operating from short grass, sand, or hard runway surfaces.  
+4.2.3 Design mission range and endurance  
+The UAV should be designed to operate not further than 1000 m from the pilot. For resilience 
+of operation, the radio equipment including data links must be capable of reliable operating ranges 
+of 1-2 km.  
+4.2.4 Weather limitations  
+The UAV should be designed to operate in winds of up to 10 m/s gusting to 15 m/s, and light 
+rain. The UAV should typically be capable of take-off and landing in crosswind components to the 
+runway of 5 m/s with gusts of 8 m/s.  
+4.2.5 Ground control station (GCS) 
+In the Ground Control Station, it is desirable but not mandated that the following information 
+should be displayed and be visible to the Operators, Flight Safety Officer, and Judges:  
+• Current UAV position on a moving map.  
+• Local Airspace, including the Flying Zone.  
+• Height AGL.  
+• Indicated Airspeed.  
+• Information on UAV Health.  
+Cairo, EGYPT 
+Page 14 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+In the absence of such live telemetry/ ground station, the team will be considered disqualified 
+and a penalty of 100% of mission score will be applied. Teams must submit the flight log file to 
+ground station judge for mission evaluation in no more than 10 minutes after leaving the judges tent. 
+4.3 Safety and environmental requirements  
+4.3.1 Flight termination system (FTS) 
+FTS must be incorporated as part of the design and is a mandatory requirement to achieve a 
+permit to fly. The purpose of the FTS is to initiate automatically all relevant actions which transform 
+the UAV into a low energy state should the data links between the GCS and UAV be lost or be 
+subject to interference/degradation.  The FTS must also be capable of manual selection via the 
+Remote Control (RC), should the Flight Safety Officer (FSO) deem the UAV’s behavior a threat to 
+the maintenance of air safety. The actions of the FTS must aim to safely land the UAV as soon as 
+possible after initiation. The throttle must be set to idle / engine off. Other actions could include, but 
+are not limited to: deployment of a recovery parachute. The FTS must be automatically initiated 
+after 5 seconds of lost uplink. The uplink is defined as the data link which provides control inputs 
+to the UAV from the GCS (manually or autonomously), including manual initiation of the FTS. The 
+FTS should be automatically initiated promptly and no longer than 10 seconds after the lost 
+downlink. The downlink is defined as the data link, which relays the UAV’s telemetry / positional 
+info and video feed to the GCS. A ‘Return to Home’ function is not acceptable as an FTS.  
+4.3.2 Other design safety requirements  
+The design and construction of the UAV must employ good design practice, with appropriate 
+use of materials and components; the design must be supported by appropriate analysis to 
+demonstrate satisfactory structural integrity, stability and control, flight and navigation 
+performance, and reliability of safety-critical systems.  
+Batteries used in the UAV must contain bright colors to facilitate their location in the event 
+of a crash. At least 25% of the upper, lower, and each side surface must be a bright color to facilitate 
+visibility in the air and in the case of a crash. Any fuel/battery combination deemed high risk in the 
+opinion of the judges may be disqualified.  
+4.3.3 Operational safety requirements  
+The UAV must remain within VLOS and no greater than 500m horizontally from the Pilot, 
+and remain below 100 m AGL. The UAV must not be flown within 50 m of any person, vessel, 
+vehicle, or structure not under the control of the Pilot. During take-off or landing, the UAV must 
+not be flown within 30 m of any person, unless that person is under the control of the pilot. The 
+maximum airspeed of the UAV in level flight must not exceed 90 m/s. During the entire flight, the 
+UAV must remain in controlled flight and within the geophone boundary of the flying zone. Failure 
+Cairo, EGYPT 
+Page 15 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+of the pilot to recover promptly a UAV appearing uncontrolled or departing from the flying zone 
+must require activation of the FTS, either by the pilot or at the direction of the FSO.  
+4.3.4 Pilot qualifications  
+The team pilot must have a qualification or equivalent (such equivalence must be 
+demonstrated to the satisfaction of MTC). Evidence of qualifications must be provided with the FRR 
+submission or prior field demonstration event. The team pilot must have flown the UAV and tested 
+it before the competition.   
+4.3.5 Environmental impact  
+In the design process, consideration should be given to environmental impact, including the 
+use of non-hazardous and recyclable materials; low pollution; low energy usage; low noise. Teams 
+are encouraged to determine the overall efficiency of the UAV, by measuring the energy usage 
+(chemical or electrical) during the testing before the Demonstration event.  
+4.3.6 Flight course 
+The orientation (direction) of the flight course will be adjusted based on the prevailing winds 
+as determined by the Flight Line Judge. The flight course will be positioned to maintain the greatest 
+possible safety to personnel and facilities. (Refer to Annex C for Airfield pam and flying zone 
+boundaries figures) 
+4.3.7 Protest procedure  
+Submitting a protest is a serious matter and will be treated as such. Teams may submit a 
+protest to the contest judicial board at any time during the competition. Protests may not be 
+submitted after the conclusion of the competition. Protests must be submitted in written format and 
+signed by the team leader. Designs are not allowed for protest submissions.  
+Protests and penalties (up to disqualification from the contest for deliberate attempts to 
+misinform officials, violate the contest rules, or safety infractions) will be decided by the Contest 
+judicial board. Protests submitted but not upheld by the judges may be given a penalty of the loss of 
+one flight score to the team submitting the protest. The decision of the Contest judicial board is final. 
+5. Statement of Work  
+This section provides details of the activities and outputs in each stage.  
+5.1 Competition stages  
+Below, the stages of the competition, and the key deliverables:  
+Cairo, EGYPT 
+Page 16 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Concept 
+(PDR Submission) 
+Design and Development 
+(CDR Submission) 
+Manufacturing and Test 
+Design 
+Presentation 
+(FRR Submission) 
+Certification 
+Flight Test 
+Demonstration 
+Mission Flights 
+Business Case 
+Presentation 
+Scrutineering 
+Figure 1. UAVC Stages and Deliverables 
+Concept: Requirements capture, trade studies, selection of system concept, initial sizing and 
+performance studies, and generation of the outline design. As a guide, this stage concludes with the 
+PDR submission.  
+Design and Development: Detailed design for manufacture supported by the structural, 
+aerodynamic, system, and performance analysis. This stage should include an assessment of how 
+the requirements are to be verified through the test, and importantly how the safety requirements are 
+to be met. Some prototyping may also be undertaken. This stage concludes with the CDR 
+submission.  
+Manufacture and Test: Construction of the UAV. This may also involve the manufacture of 
+prototypes during the earlier design stages to de-risk the design. Demonstration through analysis, 
+modeling, and physical test that the design will meet the requirements, and is sufficiently robust and 
+reliable. The physical test should include a subsystem test, as well as flight-testing of the complete 
+UAV. This stage concludes with the submission of the FRR submission.  
+Demonstration: The flying demonstration event is held over two days and comprises a multi
+stage process of qualification and demonstration, including:  
+• Design Presentation.  
+• Scrutineering.  
+• Certification Flight Test.  
+Cairo, EGYPT 
+Page 17 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• Mission Flights. 
+Further details of the Demonstration Event are provided in section 5.3 Demonstration Event.  
+5.2 Deliverable Items Description  
+5.2.1 Design Reports  
+Guidance on the PDR, CDR, and FRR deliverable items is provided at Annex B Document 
+Templates and Guidance.  
+5.2.2 Design Presentation  
+Early in the Demonstration Event, each team will give a 15 min presentation on key aspects 
+of the design and development to the judging panel. As a guide, the team presentation should include 
+the FRR Video and 10 PowerPoint slides. There will be up to 10 minutes for questions. Timings 
+will be strictly enforced.  
+The assessment panel will be looking to test each team’s communication skills as well as 
+technical knowledge; demonstrating good teamwork and organization; giving good responses to 
+questions; demonstrating a clear and concise presentation of the concept selection process, key 
+design features and supporting analysis, and the development and test program.  
+5.2.3 Manufacturing Poster  
+Teams must produce an A1-size poster with pictures and a summary showing the build, 
+assembly, and test. This must be submitted to the organizers on arrival at the flight demonstration 
+event and will be displayed at the event. The Judges will review the poster and the scrutineering 
+panel will assess the manufacturing quality of the physical UAV.  
+5.3 Demonstration Event  
+5.3.1 Logistics  
+A detailed briefing will be given at the beginning of the Demonstration Event covering the 
+logistics and timings for the event, rules and good conduct for safe operations, pre-flight briefings, 
+etc. Teams will also be given a running order and strict time schedule for the qualification process, 
+including presentation, scrutineering certification flight test, and flight missions.  The schedule is 
+necessarily tight and teams who are not ready to fly at their appointed slot time will have to re-apply 
+for a later slot, at the discretion of the organizers. Note that the flying schedule is likely to be 
+dynamic and updated during the event to take account of weather and UAV unserviceability.  
+It is expected that Teams will arrive with a fully serviceable UAV that is in good working 
+condition. Efforts will be made to retain flexibility in the schedule to allow teams who fail to pass 
+one of the qualification events time to repair, rectify, test, and re-apply, but scoring penalties may 
+apply.  
+Cairo, EGYPT 
+Page 18 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+5.3.2 Scrutineering  
+Following the presentation, a panel of expert aircraft engineers will inspect the UAV to ensure 
+that it is safe and airworthy, that any Corrective Actions made following the CDR submission or at 
+the Design presentation have been addressed, and that any late modifications introduced are 
+reviewed and accepted.  
+The scrutineering panel will have reviewed the FRR submission, which is a key input to the 
+scrutineering process as it should contain evidence of satisfactory testing. The assessment will 
+include:  
+• Regulatory Compliance - Pass/Fail criteria. 
+• Control checks – Communications; Function and Sense.  
+• Radio range check, motor off, and motor on.  
+• Verify all controls operate in the correct sense.  
+• Airworthiness Inspection – Structural and Systems Integrity. 
+• Verify that all components are adequately secured; fasteners are tight and are correctly locked. 
+• Verify propeller structural and attachment integrity. 
+• Check general integrity of the payload and deployment system. 
+• Visual inspection of all electronic wiring to assure adequate wire gauges have been used, 
+wires and connectors are properly supported. 
+• Verify the battery connections, tightening, and health (all handmade and non-commercial 
+batteris are prohibited). 
+• Verify correct operation of the fail-safe flight termination systems. 
+Should the UAV fail the scrutineering, the team will be given the chance, if practical and if 
+time permits, to rectify the issues and re-apply for scrutineering.  
+5.3.3 Manufacturing assessment  
+The scrutineering panel will also conduct the manufacturing assessment (a marked prize) and look 
+for:  
+• Design and Build quality, including use of appropriate materials, systems integration, and 
+configuration control. 
+• Attention to detail in assembly and aesthetics. 
+• Sound and safe workshop practices.  
+Cairo, EGYPT 
+Page 19 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+5.3.4 Certification flight test  
+The certification flight test will assess the basic operation, to include:  
+• Take-off from the designated Take-off and Landing area. After take-off, the UAV 
+must maintain steady controlled flight at altitudes above 50 m and less than 100 m AGL. 
+Take-off under manual control with the transition to automatic control is permitted. 
+• Demonstrate maneuverability by flying a figure of eight, in the same flight. 
+• Loiter in a ‘racetrack pattern over the airfield at a defined point for a period of 2 
+minutes at a height of 100 m. 
+• Land, back at the take-off point. 
+• An element of ground-based assistance for take-off and landing is acceptable, but the 
+aircraft should operate automatically during other phases of flight.  
+• Demonstrate switch between automatic and manual flight.  
+The assessors will be looking to confirm that the team operating the UAV is competent as 
+well as confirming the airworthiness of the UAV itself.  
+5.3.5 Flight demonstration missions  
+Upon successful issue of a Permit to Fly, the Team will have a short time to prepare their 
+aircraft for each mission flight.  
+four missions are detailed with examples & waypoint data in Annex A.  The exact mission 
+waypoints, target coordinates, and obstacles will be communicated through the interoperability 
+system and briefed to each team at the start of the event. 
+5.3.6 Safety of operations  
+The Flight Safety Officer must have absolute discretion to refuse team permission to fly or to 
+order the termination of a flight in progress. Only teams issued with a ‘Permit to Test’ through the 
+scrutineering process, and a ‘Permit to Fly’ through the certification test flight, will be eligible to 
+enter the flying demonstration stage. Teams must be responsible for the removal of all batteries from 
+the site that they bring to the event, including safe disposal of any damaged batteries.  
+6. Adjudication and Scoring Criteria  
+6.1 Overall scoring breakdown  
+The competition will be assessed across three main elements, themselves broken down into 
+sub-elements:  
+Design (100 points), comprising: 
+• PDR Submission 
+• CDR Submission  
+(25) 
+(75) 
+Cairo, EGYPT 
+Page 20 of 33 
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 21 of 33 
+ Flight Readiness (150 points), comprising:  
+• FRR Submission  (25) 
+• Design Presentation (100) 
+• Scrutineering and Manufacturing Poster Flight (25) 
+ Demonstration (400 points), comprising: 
+• Mission 1  (200) 
+• Mission 2   (150) 
+A maximum of 600 points is therefore available. The detail of scoring the Flight 
+Demonstration is given in the tables below.  
+6.2 Flight demonstration for Multi Rotors Challenge: 
+  6.2.1 Mission 1: Remote Investigation Mission 
+  After take-off while carrying the ground vehicle of as much as possible payload mass, the 
+team shall navigate one lap within the flying zone visiting given 4 waypoints (WP 1, WP 2, WP 3 
+and WP 4). After completing one lap the team shall navigate to the drop off location marked by WP 
+5 to land and free the payload avoiding the given obstacles. The ground vehicle shall perform a 
+ground trip of maximum distance of 50 meters. the UAV takeoff again and perform a full successful 
+lap again before returning back to the take off area in front of the ground control station.  
+The teams will be given a set of stationary obstacles. Each stationary obstacle will be a solid 
+cylinder, with a height axis perpendicular to the ground, and a bottom face on the ground. The 
+cylinders will have a radius between 5 to 10 meters, and a height of 100 meters.  
+Test Scoring Max Score 
+Payload Score 𝑇𝑜𝑎𝑡𝑎𝑙 𝑝𝑎𝑦𝑙𝑜𝑎𝑑 𝑆𝑐𝑜𝑟𝑒=  𝑡𝑜𝑡𝑎𝑙 𝑤𝑒𝑖𝑔ℎ𝑡 𝑜𝑓 𝑡ℎ𝑒 𝑔𝑟𝑜𝑢𝑛𝑑 𝑣𝑒ℎ𝑖𝑐𝑙𝑒
+0.5  𝑘𝑔 ∗10 
+Deduct 50% of the payload score if it wasn’t  deployed safely. 
+60* 
+Navigation Accuracy 
+Score 
+• 20 points for the successful lap . A successful lap is the lap at which all 
+the given points have been navigated successfully. 20 
+Autonomous Operations 
+Score 
+• 30 points for fully autonomous operation including Take-Off, 
+Navigation, Payload Drop, and Landing 
+• Deduct:  
+▪ 5 points for manual take-off.  
+▪ 5 points for manual landing. 
+▪ 10 points for manual payload delivery. 
+▪ 10 points if the flight is manual. 
+30 
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 22 of 33 
+Test Scoring Max Score 
+Accuracy of delivering 
+the ground vehicle 
+• 30 points for landing within 10 meters of WP 5.  
+• 20 points for landing within 20 meters of WP 5. 
+• 15 points for landing within 30 meters of WP 5.  
+• 10 points for landing within 40 meters of WP 5. 
+• 5 points for landing within 50 meters of WP 5. 
+30 
+Best time score 
+Best time score = 60 ∗ 𝑚𝑖𝑛𝑖𝑚𝑢𝑚 𝑚𝑖𝑠𝑠𝑖𝑜𝑛 𝑡𝑖𝑚𝑒 𝑜𝑓 𝑎𝑙𝑙 𝑡𝑒𝑎𝑚𝑠
+𝑡ℎ𝑒 𝑚𝑖𝑠𝑠𝑖𝑜𝑛 𝑡𝑖𝑚𝑒 𝑜𝑓 𝑡ℎ𝑒 𝑡𝑒𝑎𝑚 
+ All teams shall understand that the minimum mission time can only be 
+considered for a team which succeeded in reaching the WP 5 and return 
+back safely. 
+60 
+Penalities 
+• 50 % penalty for single extended breach of Geo-fence (for 5 sec up to 
+10 sec).  
+• 100 % penalty for repeated breach of Geo-fence or a period exceeding 
+10 sec. 
+• Detuct 5 points for each obstacle approach. 
+• Deduct 5 points for failing to land back at the designated take-off and 
+landing point. 
+• A penality of 50% of the scored points will be deducted if the UAV failes 
+to land safely at the end of the mission. 
+• Deduct 10 points if the team is not ready for take-off within 10 minutes 
+of arriving at the flight line and the mission will be terminated after 15 
+minutes. 
+• Deduct 5 points for every minute over the 10- minute maximum mission 
+time, measured from take-off to touchdown and the aircraft coming to a 
+halt, and the mission will be terminated after 15 minutes. 
+ 
+Maximum Score: 200* 
+ 
+* Maximum score assumes 3kg payload weight deployed. Note that 3kg is not a maximum 
+payload weight limit within the rules (though it may be challenging technically). Thus, the 
+maximum score achieved could be greater than 200 if more than 3kg payload mass were 
+successfully deployed. 
+ ** Total permitted time is 30 minutes. If the permitted time passed without performing 
+the mission will be canceled and cannot be repeated however, only the judge board can give 
+this permission in a specific condition. 
+ 
+6.2.2 Mission 2: Reconnaissance and Airdrop Operation 
+At this mission, the teams shall search and locate 4 different flags at a rectangular search zone 
+defined by 4 watpoints (WP 1, WP 2, WP 3 and WP 4). One of the given flags will be defined as 
+ 
+ 
+ 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+ 
+ 
+Cairo, EGYPT Page 23 of 33 
+the target at which the team shall drop the payload before returning back to the take off area. The 
+payload used at mission 2 shall be the same one used at mission 1 (Remote Investigation Mission). 
+ 
+Test Scoring Max Score 
+Flags Location and 
+Identification Score 
+• 10 points for correct flag identifaction 
+• 10 point for correct location of the flag as follows: 
+o 10 points for flag identified within 20 meters’ accuracy 
+o 8 points for flag were identified within 20 m and 30 m from the 
+target center. 
+o 6 points for flag identified within 30 and 40 meters from the 
+target center. 
+o 4 points for flag identified within 40 and 50 meters from the 
+target center. 
+o 2 point for flag identified within 50 and 60 meters from the 
+target center. 
+80 
+Autonomous Operation 
+• 20 points for fully autonomous operation including Take-Off, 
+Navigation, Payload Drop, and Landing 
+• Deduct: 
+▪ 5 points for manual take-off. 
+▪ 5 points for manual landing. 
+▪ 5 points if the flight is manual.. 
+▪ 5 points if the payload drop is manual. 
+20 
+Accuracy of delivering 
+the ground vehicle 
+• 30 points for landing within 5 meters of target.  
+• 20 points for landing within 10 meters of target. 
+• 15 points for landing within 20 meters of target.  
+• 10 points for landing within 30 meters of target. 
+• 5 points for landing within 50 meters of target. 
+• Deduct 50% of the payload score if it wasn’t  deployed safely. 
+25 
+Ground distance 
+• Each team will get one point per each 2 meters travelled by the 
+ground vehicle. The total distance will be calculated as the straight 
+distance between the start and finish points.  
+25 
+penalities 
+• Deduct 10 points if the team is not ready for take-off within 10 minutes 
+of arriving at the flight line and the mission will be terminated after 15 
+minutes. 
+• Deduct 10 points for failing to land back at the designated take-off and 
+landing point. 
+• A penality of 50% of the scored points will be deducted if the UAV 
+failes to land safely at the end of the mission. 
+Deduct 5 points for each time UAV go below 50 m 
+ 
+ Maximum Score 200 
+  
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Annex A Missions  
+A.1 Objective  
+two missions shall be flown, each testing different performance characteristics of the UAVC:  
+Multi Rotors Division  
+Mission 1: Remote Investigation: testing the ability of the teams to integrate between aerial 
+and ground vehicles and make use of the great accuracy expected from multi rotors platforms to 
+deliver and control ground vehicle far from the ground control station of the team. 
+Mission 2: Reconnaissance and Air Landing mission: testing the ability to design a multi rotor 
+platform equipped with image recording and processing system that’s capable of locating target to 
+deliver a certain target. A passive goal of this mission is to test the ability of the teams to control the 
+UAS during the mission. 
+A.2 General Points  
+A.2.1 Takeoff  
+Take-off must be conducted within the designated take-off and landing box, into the wind as 
+far as practicable. After take-off, the system must maintain steady controlled flight at any suitable 
+height, typically between 50 - 100 m. Take-off under manual control with the transition to automatic 
+flight is permitted, though a higher score will be given to automatic take-off. The mission time starts 
+when the team signals they are ready and the Flight Safety Officer gives clearance for take-off.  
+A.2.2 Landing  
+The UAV must return to and land at the designated take-off and landing zone. Transition to 
+manual control is permitted for landing, though a fully automatic landing will score more points.  
+The mission is complete when the UAV comes to a halt and the engine is stopped.  
+A.2.3 Navigation  
+Each team will be provided with a map of the airfield, showing the geofence boundary within 
+which the UAV must remain at all times, together with any other no-fly zones. The map will provide 
+GPS coordinates for the geofence vertices, the Waypoints (WPs), Obstacles, and the drop-off 
+location.  
+A mission route will define the WP order. The UAV should aim to fly directly overhead each 
+WP, and the accuracy of the navigation will be evaluated by analysis of the GPS data logger after 
+the flight. Points will be deducted for breach of the geofence. At the Flight Safety Officer’s direction, 
+the Flight Termination System may be initiated upon such breach, or the team may be directed to 
+land the UAV as soon as it is safe.   
+Cairo, EGYPT 
+Page 24 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+A.2.4 Operating Height  
+All operating heights between 50:100 m are valid within the allowable flying zone. The UAV 
+must drop the payload from a minimum of 50 m height above ground, and cannot land to place the 
+payload. During transit phases between the landing area to the target area, the UAV must maintain 
+a safe height above ground.  
+A.2.5 Timing  
+With many teams flying multiple missions, it is essential for the smooth running of the event 
+that teams are punctual with their timing, and do not over-run the allocated slot time. To keep up 
+the flying sequence, there will be at least two teams at the flight line at any one time, so that if one 
+team has to withdraw because of technical problems, another team is immediately ready to fly. From 
+arriving at the flight line and being nominated first in line to fly a mission, a maximum of 10 minutes 
+is allowed for pre-flight preparation.  Each mission is a maximum of 10 min duration, from take-off 
+to landing with the UAV stopped. Additionally, an overall maximum time limit of 20 minutes must 
+be strictly enforced from a team being notified it is first in line for a mission flight to departing the 
+flight line area after the mission. Points will be deducted if the team breaches these time limits. If a 
+team cannot get the UAV ready within the 10 min allowance, it must retire and request another 
+mission slot time, which may be granted at the discretion of the organizers. 
+Cairo, EGYPT 
+Page 25 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Annex B Document Templates and Guidance  
+This Annex guides the structure and content of the PDR, CDR, and FRR deliverables. Teams 
+are also encouraged to reflect on the engineering events summarized in section 2.4 Engineering 
+Events, which indicates what the Judges are looking for throughout the competition.  
+B.1 Preliminary Design Review (PDR) submission  
+The Concept stage culminates with the Preliminary Design Review Submission, a written 
+report of no more than 15 pages in the body of the report supported by a maximum of 3 pages of 
+schematics or tables. The submitted report should describe the preliminary design of the team’s 
+airframe and the rationale behind their design choices. The purpose of the report is to show the 
+systems engineering process, design analysis, and tradeoffs, final solution, tests that were conducted 
+and performance data, and expected task performance. The report must address the mission tasks 
+the team is capable of achieving during flight, and if a team elects not to include certain elements 
+(e.g. airdrop) it should be so stated. The suggested structure and content should be:  
+Title page: 
+• University/faculty name. 
+• Team name. 
+• A photo of the UAV (The real or CAD model). 
+• Team leader name and email address. 
+• Date of submission. 
+Introduction: 
+• Overview: briefly introduce your team. 
+• Team organization (including names of team members, academic departments, their 
+level, and their role). 
+Project Management  
+• Project plan with the main activities, lead times, and dependencies. 
+• Table summarizing the project risks and their mitigation.  
+Requirement Capture  
+• Summary of UAV Requirements, including regulatory requirements. 
+• Summary of competition missions’ requirements.   
+Concept Selection  
+• The Systems Engineering approach adopted to develop compliant solutions. 
+Cairo, EGYPT 
+Page 26 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• Discussion of the design drivers, the concept generation process, concept options 
+considered, the trade studies undertaken, and the factors influencing the down-select to the 
+chosen concept. 
+• UAV overall layout & description with a three-view scale drawing.  
+Performance Calculations  
+Preliminary aerodynamic, structural, and performance calculations supporting the initial 
+sizing, basic stability, and control calculations, together with a weight and balance 
+estimate.  
+Weight Budget  
+Cost Budget Safety  
+• An overview of the safety risks, presented in a table of hazards and mitigating design 
+features.  
+• A short description of the approach to RF compliance. 
+• A short description of the safety features incorporated to mitigate the risks such as the 
+flight termination system. 
+Design Description  
+• Diagram showing the preliminary system architecture and data flow for the navigation 
+and mission control, flight control, vision sensor, and the design for automatic operation. 
+• Brief functional description, and the rationale for selection of each of the proposed 
+systems, including airframe, propulsion, flight controls, navigation & mission control, 
+sensors, image processing, autonomy/automatic operation, payload carriage, and delivery 
+system, FTS.  
+Test Plan  
+A summary of the approach to ‘Certification and Qualification’, which could include 
+design and analysis evidence to be generated in the next stage, and the outline elements 
+of the test program to demonstrate the integrity of the system.  
+References 
+Appendices (if exist) 
+Cairo, EGYPT 
+Page 27 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+B.2 Critical Design Review (CDR) Submission  
+A key output towards the end of the Detail Design stage is the Critical Design Review 
+Submission, a written report of no more than 25 pages supported by a maximum of 5 pages of 
+diagrams and appendices. The suggested structure and content should be:  
+Title page 
+• University/faculty name. 
+• Team name. 
+• A photo of the UAV (The real or CAD model). 
+• Team leader name and email address. 
+• Date of submission. 
+Introduction  
+Changes from PDR  
+• Note any update to the information presented in the PDR.  
+• Team organization and roles.  
+• A project plan including main activities, lead times, and dependencies.  
+• Project risks and their mitigation.  
+• System concept  
+• Performance, weight, and cost  
+Detailed Design and Manufacturing Description  
+• UAV overall layout & description with a three-view drawing showing dimensions and 
+center of gravity, a summary of the rationale for the layout, and key design features.  
+• Description of the Aeromechanical Design, including where appropriate the materials 
+and construction techniques for each of the elements. This should include:  
+o Arrangement of flying surfaces and major components.  
+o Airframe structural design including consideration of flight, ground, handling, and 
+transport requirements.  
+o Aerodynamic design and performance, including stability and control.  
+o Control actuation system providing roll, pitch, and yaw control. 
+o Propulsion system. 
+Cairo, EGYPT 
+Page 28 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+o Fuel system / propulsion battery.  
+o Undercarriage.  
+o Payload carriage and release system. 
+o Payload protection system. 
+o Flight termination system.  
+o Description of the avionics, mission system, and electrical power. 
+o Mission planning and performance analysis. 
+o Autopilot design and automatic operation.  
+o Avionics, navigation, and mission control system.  
+o Sensors and image processing system. 
+o The radio control system, including data link and telemetry.  
+o Ground control station.  
+o Brief description of any consideration given to support equipment, such as test 
+equipment, handling, or storage fixtures.  
+o Analysis and modeling.  Provide a summary of the analysis and test undertaken to 
+support the design and development, e.g.  
+o Structural performance.  
+o Aerodynamic performance.  
+o Payload release dynamics.  
+o Navigation and mission performance.  
+Qualification Test Plan  
+• Summary of the proposed test plan for the UAV, which may include physical testing 
+supported by modeling, and including:  
+o Structural testing. 
+o Subsystem testing. 
+o Flight-testing.  
+Cairo, EGYPT 
+Page 29 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Safety Case  
+• The safety case should show an understanding of the main regulations relevant to this 
+UAV. It should present the argument demonstrating the airworthiness of the UAV, 
+summarizing the main safety risks and their mitigation, with arguments supported by 
+evidence from design, analysis, or test.  
+• One of the mitigations to several safety risks is the incorporation of the FTS. The 
+safety case should describe how the FTS mitigates each of the identified risks that it is 
+designed to address. The approach to compliance with the RF requirements should be 
+described. The safe operation of the UAV should be discussed, in addition to the technical 
+design.  
+Verification & Validation Register  
+A short description of the approach to Verification & Validation is supported by a detailed 
+table of results.  
+Conclusions. 
+References. 
+Appendices (if exist). 
+B.3 Flight Readiness Review (FRR) Submission  
+The Manufacture and Test stage culminates with the FRR Submission, comprising:  
+• A video no longer than 4 minutes in duration showing evidence of the test flying 
+undertaken;  
+• A statement of any changes introduced since the CDR;  
+• A confirmation that any Corrective Actions required by the judges from the CDR have 
+been fully addressed;  
+• Confirmation of the team pilot and the compliance of pilot qualifications with the 
+requirements of section 3.3.4 Pilot Licensing and Insurance;  
+• A signed declaration by the supervisor, that in their opinion:  
+• The UAV appears compliant with the requirements noted in section 3 Design and 
+Operational Requirements; the design and build quality is satisfactory;  
+• Safety and airworthiness aspects have been addressed satisfactorily, with appropriate 
+fail-safe mechanisms and a risk register completed;  
+• The system has been tested, both by modeling and demonstration to evaluate the 
+performance and reliability;  
+Cairo, EGYPT 
+Page 30 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+• The team members preparing and operating the UAVs are suitably competent to 
+ensure safe operations.  
+A ‘Permit to Test’ will be issued by the Flight Safety Officer for teams that submit a 
+satisfactory Flight Readiness Review, and satisfactorily complete the scrutineering on the 
+first day of the Demonstration Event. 
+Annex C Airfield/Flying Zone boundries 
+C.1 Sample Mission Map 
+At Check-In and Orientation, teams will be given the GPS locations of the Geo-fence 
+boundaries and the Waypoints. 
+Figure 2. Mission Flight Boundary example. 
+Deliverables submission 
+According to the competition rules, all deliverables will be submitted to the judges during 
+the flight demonstration and before leaving the Ground station tent.  
+C.2 Target description  
+The following figure demonstrates an example of the identified target dimensions (Flag)   
+2 m  
+Figure 3. Target Dimensions. 
+1m 
+Cairo, EGYPT 
+Page 31 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Figure 4. Airfield Plan example.  
+Cairo, EGYPT 
+Page 32 of 33 
+The 10th International Competition of the Military Technical College 
+Unmanned Aerial Vehicle Challenge (UAVC-9) 
+Annex D – Daily Schedule 
+Saturday, July 11, 2026 
+• 09:00–18:00 — Registration and Equipment Drop-Off. 
+• 14:00–15:00 — Orientation. 
+• 15:00–18:00 — Practice Course. 
+Sunday, July 12, 2026 
+• 05:00–6:00   — Gathering at MTC. 
+• 6:00–8:00     — Transportation to airport. 
+• 8:00–9:00     — Opening ceremony and welcoming show at the airport. 
+• 9:00–17:00   — Flight demonstration 
+• 17:00–19:00 — Transportation back to MTC. 
+Monday, July 13, 2026 
+• 05:00–6:00   — Gathering at MTC. 
+• 6:00–8:00     — Transportation to airport. 
+• 8:00–17:00   — Flight demonstration 
+• 17:00–19:00 — Transportation back to MTC. 
+Tuesday, July 14, 2026 
+• 10:00–17:00 — Presentation task. 
+Cairo, EGYPT 
+Page 33 of 33 
