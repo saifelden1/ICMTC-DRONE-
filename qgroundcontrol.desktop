@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=QGroundControl
+Comment=Ground Control Station for Drones
+Exec=/home/saif/Desktop/DronePRJ/QGroundControl-x86_64.AppImage
+Icon=/home/saif/Desktop/DronePRJ/qgroundcontrol.png
+Terminal=false
+Categories=Utility;Application;
+StartupNotify=true
