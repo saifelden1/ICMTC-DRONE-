@@ -1,0 +1,362 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+
+% ---------- Formatting ----------
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+\onehalfspacing
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{UAVC-9 Preliminary Design Review (PDR)}
+\rhead{\thepage}
+
+% ---------- Helper commands ----------
+\newcommand{\placeholder}[1]{\textcolor{blue}{\textbf{[Fill: #1]}}}
+\newcommand{\mechplaceholder}{\textcolor{red}{\textbf{[Mechanical/airframe design content placeholder]}}}
+
+\begin{document}
+
+% ==================================================
+% Title Page
+% ==================================================
+\begin{titlepage}
+    \centering
+    {\Large \textbf{Preliminary Design Review (PDR)} \\[0.5em]}
+    {\large The 10th International Competition of the Military Technical College \\ UAV Challenge (UAVC-9)}\\[2em]
+
+    {\large \textbf{University / Faculty:} \placeholder{University and faculty name}}\\[0.5em]
+    {\large \textbf{Team Name:} \placeholder{Team name}}\\[1.0em]
+
+    % UAV photo placeholder
+    \fbox{\parbox[c][7cm][c]{0.8\textwidth}{\centering
+    \textbf{Insert UAV Photo Here}\\
+    (Real prototype or CAD model)
+    }}\\[1.0em]
+
+    {\large \textbf{Team Leader:} \placeholder{Full name}}\\[0.4em]
+    {\large \textbf{Email:} \placeholder{Leader email}}\\[0.4em]
+    {\large \textbf{Submission Date:} \placeholder{DD Month YYYY}}\\[2em]
+
+    \vfill
+    {\normalsize Cairo, Egypt}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ==================================================
+% 1. Introduction
+% ==================================================
+\section{Introduction}
+
+\subsection{Overview}
+\placeholder{Briefly introduce the team, project vision, and competition objective.}
+
+\subsection{Team Organization}
+\begin{longtable}{p{3.2cm}p{2.6cm}p{2.4cm}p{2.6cm}p{4.0cm}}
+\toprule
+\textbf{Name} & \textbf{Department} & \textbf{Level} & \textbf{Role} & \textbf{Responsibilities} \\
+\midrule
+\endhead
+\placeholder{Member 1} & \placeholder{Dept} & \placeholder{Level} & \placeholder{Role} & \placeholder{Responsibilities} \\
+\placeholder{Member 2} & \placeholder{Dept} & \placeholder{Level} & \placeholder{Role} & \placeholder{Responsibilities} \\
+\placeholder{Member 3} & \placeholder{Dept} & \placeholder{Level} & \placeholder{Role} & \placeholder{Responsibilities} \\
+\bottomrule
+\end{longtable}
+
+% ==================================================
+% 2. Project Management
+% ==================================================
+\section{Project Management}
+
+\subsection{Project Plan (Activities, Lead Times, Dependencies)}
+\placeholder{Provide a short narrative of planning approach and milestones.}
+
+\begin{longtable}{p{0.7cm}p{4.1cm}p{2.2cm}p{2.2cm}p{2.5cm}p{3.0cm}}
+\toprule
+\textbf{ID} & \textbf{Activity} & \textbf{Start} & \textbf{End} & \textbf{Lead Time} & \textbf{Dependencies} \\
+\midrule
+\endhead
+A1 & \placeholder{Requirements freeze} & \placeholder{Date} & \placeholder{Date} & \placeholder{Weeks} & --- \\
+A2 & \placeholder{Embedded HW prototyping} & \placeholder{Date} & \placeholder{Date} & \placeholder{Weeks} & A1 \\
+A3 & \placeholder{Flight SW integration} & \placeholder{Date} & \placeholder{Date} & \placeholder{Weeks} & A2 \\
+A4 & \placeholder{Ground tests + tuning} & \placeholder{Date} & \placeholder{Date} & \placeholder{Weeks} & A3 \\
+\bottomrule
+\end{longtable}
+
+\subsection{Project Risks and Mitigation}
+\begin{longtable}{p{4.2cm}p{1.6cm}p{1.8cm}p{3.8cm}p{3.2cm}}
+\toprule
+\textbf{Risk} & \textbf{Prob.} & \textbf{Impact} & \textbf{Mitigation} & \textbf{Owner} \\
+\midrule
+\endhead
+\placeholder{GNSS interference} & M & H & \placeholder{Dual-source navigation, test in noisy environments} & \placeholder{Name} \\
+\placeholder{Power rail instability} & M & H & \placeholder{Separate power domains, bench stress testing} & \placeholder{Name} \\
+\placeholder{Payload release failure} & L & H & \placeholder{Redundant actuation + fail-safe logic} & \placeholder{Name} \\
+\bottomrule
+\end{longtable}
+
+% ==================================================
+% 3. Requirement Capture
+% ==================================================
+\section{Requirement Capture}
+
+\subsection{Summary of UAV and Regulatory Requirements}
+\placeholder{Summarize airworthiness, safety, frequency, and operational constraints.}
+
+\begin{longtable}{p{1.3cm}p{7.0cm}p{2.5cm}p{3.8cm}}
+\toprule
+\textbf{Req ID} & \textbf{Requirement Statement} & \textbf{Source} & \textbf{Verification Method} \\
+\midrule
+\endhead
+R-01 & \placeholder{UAV shall maintain stable controlled flight in mission envelope.} & \placeholder{Competition/Reg} & \placeholder{Flight test + telemetry log} \\
+R-02 & \placeholder{UAV shall have independent flight termination capability.} & \placeholder{Safety rules} & \placeholder{Ground + flight demonstration} \\
+R-03 & \placeholder{Telemetry link shall report position and status in real time.} & \placeholder{Mission need} & \placeholder{Integration test} \\
+\bottomrule
+\end{longtable}
+
+\subsection{Summary of Mission Requirements}
+\placeholder{State which mission elements your team will attempt; explicitly mention omitted tasks (e.g., airdrop) if applicable.}
+
+\begin{tabularx}{\textwidth}{p{3.2cm}X p{2.8cm}p{2.8cm}}
+\toprule
+\textbf{Mission Task} & \textbf{Capability Statement} & \textbf{Status} & \textbf{Notes} \\
+\midrule
+\placeholder{Autonomous waypoint flight} & \placeholder{Describe expected capability} & \placeholder{Included} & \placeholder{Expected performance} \\
+\placeholder{Target detection / vision} & \placeholder{Describe expected capability} & \placeholder{Included} & \placeholder{Conditions / limits} \\
+\placeholder{Airdrop} & \placeholder{State if excluded/included} & \placeholder{Excluded or Included} & \placeholder{Reason if excluded} \\
+\bottomrule
+\end{tabularx}
+
+% ==================================================
+% 4. Concept Selection
+% ==================================================
+\section{Concept Selection}
+
+\subsection{Systems Engineering Approach}
+\placeholder{Describe requirement decomposition, architecture definition, trade studies, and down-select logic.}
+
+\subsection{Design Drivers and Concept Generation}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Primary drivers:} \placeholder{Endurance, reliability, navigation precision, cost, safety, integration effort.}
+    \item \textbf{Concept options considered:} \placeholder{Option A/B/C short descriptions.}
+    \item \textbf{Trade study method:} \placeholder{Weighted decision matrix / Pugh / analytical comparison.}
+\end{itemize}
+
+\subsection{Trade Study Summary}
+\begin{longtable}{p{3.0cm}p{3.5cm}p{3.5cm}p{3.2cm}p{2.4cm}}
+\toprule
+\textbf{Subsystem} & \textbf{Option 1} & \textbf{Option 2} & \textbf{Decision Factors} & \textbf{Selected} \\
+\midrule
+\endhead
+Flight controller & \placeholder{Pixhawk variant} & \placeholder{Alternative} & \placeholder{I/O, reliability, ecosystem} & \placeholder{Chosen} \\
+Companion computer & \placeholder{Raspberry Pi} & \placeholder{Alternative SBC} & \placeholder{Compute, power, software stack} & \placeholder{Chosen} \\
+Telemetry link & \placeholder{RF module A} & \placeholder{RF module B} & \placeholder{Range, legal band, robustness} & \placeholder{Chosen} \\
+\bottomrule
+\end{longtable}
+
+\subsection{UAV Overall Layout and Three-View Drawing}
+\mechplaceholder
+
+\fbox{\parbox[c][6cm][c]{0.95\textwidth}{\centering
+\textbf{Insert three-view scale drawing here (Top / Side / Front)}
+}}
+
+% ==================================================
+% 5. Performance Calculations
+% ==================================================
+\section{Performance Calculations}
+
+\subsection{Preliminary Aerodynamic and Structural Calculations}
+\mechplaceholder
+
+\subsection{Embedded/Control-Oriented Performance Estimates}
+\placeholder{Include control loop rates, sensor update rates, link latency budget, compute utilization, and fault response timing.}
+
+\begin{tabularx}{\textwidth}{p{5.0cm}p{3.2cm}p{3.2cm}X}
+\toprule
+\textbf{Parameter} & \textbf{Target} & \textbf{Estimated} & \textbf{Basis} \\
+\midrule
+Navigation update rate & \placeholder{Hz} & \placeholder{Hz} & \placeholder{Sensor + estimator config} \\
+Autopilot loop rate & \placeholder{Hz} & \placeholder{Hz} & \placeholder{FC firmware settings} \\
+End-to-end telemetry latency & \placeholder{ms} & \placeholder{ms} & \placeholder{Bench measurements} \\
+Fail-safe reaction time & \placeholder{s} & \placeholder{s} & \placeholder{SITL/bench validation} \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Stability, Control, and Weight \& Balance}
+\placeholder{Provide initial stability/control assessment and CG range estimate.}
+
+% ==================================================
+% 6. Weight Budget
+% ==================================================
+\section{Weight Budget}
+
+\begin{longtable}{p{5.5cm}p{2.2cm}p{2.2cm}p{4.0cm}}
+\toprule
+\textbf{Item} & \textbf{Mass (g)} & \textbf{\% Total} & \textbf{Notes} \\
+\midrule
+\endhead
+Airframe structure & \placeholder{} & \placeholder{} & \mechplaceholder \\
+Propulsion system & \placeholder{} & \placeholder{} & \placeholder{Motors/ESC/propellers} \\
+Battery & \placeholder{} & \placeholder{} & \placeholder{Chemistry/capacity} \\
+Flight controller + sensors & \placeholder{} & \placeholder{} & \placeholder{IMU, GPS, compass, etc.} \\
+Companion computer + vision payload & \placeholder{} & \placeholder{} & \placeholder{Raspberry Pi, camera, adapters} \\
+Telemetry and RF & \placeholder{} & \placeholder{} & \placeholder{Transceivers, antennas} \\
+Payload system & \placeholder{} & \placeholder{} & \placeholder{Mission-dependent} \\
+\midrule
+\textbf{Total} & \placeholder{} & 100\% & \placeholder{Check against MTOW limit} \\
+\bottomrule
+\end{longtable}
+
+% ==================================================
+% 7. Cost Budget
+% ==================================================
+\section{Cost Budget}
+
+\begin{longtable}{p{5.3cm}p{2.0cm}p{2.0cm}p{2.5cm}p{2.7cm}}
+\toprule
+\textbf{Subsystem} & \textbf{Qty} & \textbf{Unit Cost} & \textbf{Subtotal} & \textbf{Supplier / Notes} \\
+\midrule
+\endhead
+Airframe materials & \placeholder{} & \placeholder{} & \placeholder{} & \mechplaceholder \\
+Propulsion components & \placeholder{} & \placeholder{} & \placeholder{} & \placeholder{} \\
+Flight controller and avionics & \placeholder{} & \placeholder{} & \placeholder{} & \placeholder{} \\
+Companion compute + camera & \placeholder{} & \placeholder{} & \placeholder{} & \placeholder{} \\
+Telemetry and RF components & \placeholder{} & \placeholder{} & \placeholder{} & \placeholder{} \\
+\midrule
+\textbf{Total Estimated Cost} & -- & -- & \placeholder{} & \placeholder{Include contingency if needed} \\
+\bottomrule
+\end{longtable}
+
+% ==================================================
+% 8. Safety
+% ==================================================
+\section{Safety}
+
+\subsection{Hazard Analysis and Mitigating Features}
+\begin{longtable}{p{3.8cm}p{2.2cm}p{2.0cm}p{3.6cm}p{2.4cm}}
+\toprule
+\textbf{Hazard} & \textbf{Cause} & \textbf{Risk Level} & \textbf{Mitigation by Design} & \textbf{Verification} \\
+\midrule
+\endhead
+Loss of control link & \placeholder{} & \placeholder{} & \placeholder{Failsafe RTL/hold/land behavior} & \placeholder{} \\
+Propulsion failure & \placeholder{} & \placeholder{} & \placeholder{Preflight checks, component margin} & \placeholder{} \\
+Battery thermal event & \placeholder{} & \placeholder{} & \placeholder{Power monitoring, enclosure, SOP} & \placeholder{} \\
+Unsafe mission termination & \placeholder{} & \placeholder{} & \placeholder{FTS design and arming protocol} & \placeholder{} \\
+\bottomrule
+\end{longtable}
+
+\subsection{RF Compliance Approach}
+\placeholder{Summarize operating frequencies, legal limits, licensing/regulatory checks, and test/validation approach.}
+
+\subsection{Safety Features (Including FTS)}
+\placeholder{Describe safety architecture: geofencing, arming logic, FTS trigger path, manual override, and recovery procedures.}
+
+% ==================================================
+% 9. Design Description
+% ==================================================
+\section{Design Description}
+
+\subsection{Preliminary System Architecture and Data Flow}
+\placeholder{Describe navigation \/ mission control \/ flight control \/ vision \/ autonomy interfaces.}
+
+\fbox{\parbox[c][7cm][c]{0.95\textwidth}{\centering
+\textbf{Insert system architecture diagram and data flow figure here}
+}}
+
+\subsection{Subsystem Functional Description and Rationale}
+
+\subsubsection*{Airframe}
+\mechplaceholder
+
+\subsubsection*{Propulsion}
+\placeholder{Motor/ESC/propeller selection rationale and expected performance margins.}
+
+\subsubsection*{Flight Control}
+\placeholder{Flight controller hardware, firmware stack, update rates, failsafe logic.}
+
+\subsubsection*{Navigation \& Mission Control}
+\placeholder{GNSS/IMU fusion strategy, mission planner integration, mode management.}
+
+\subsubsection*{Sensors}
+\placeholder{Primary and redundant sensors, calibration approach, health monitoring.}
+
+\subsubsection*{Image Processing}
+\placeholder{Vision pipeline, model/algorithm choice, expected detection performance.}
+
+\subsubsection*{Autonomy / Automatic Operation}
+\placeholder{Autonomous mission flow, state machine, exception handling strategy.}
+
+\subsubsection*{Payload Carriage and Delivery System}
+\placeholder{Include payload mechanism summary or explicitly state exclusion.}
+
+\subsubsection*{Flight Termination System (FTS)}
+\placeholder{Trigger conditions, independent path, and test evidence plan.}
+
+% ==================================================
+% 10. Test Plan
+% ==================================================
+\section{Test Plan}
+
+\subsection{Certification and Qualification Approach}
+\placeholder{Summarize design evidence to be generated in next stage (analysis, bench tests, flight tests, reviews).}
+
+\subsection{Planned Test Program}
+\begin{longtable}{p{1.2cm}p{4.5cm}p{2.8cm}p{2.8cm}p{3.6cm}}
+\toprule
+\textbf{Test ID} & \textbf{Objective} & \textbf{Method} & \textbf{Pass Criteria} & \textbf{Evidence Output} \\
+\midrule
+\endhead
+T-01 & \placeholder{Power integrity validation} & \placeholder{Bench} & \placeholder{Within limits} & \placeholder{Scope captures/logs} \\
+T-02 & \placeholder{Navigation robustness} & \placeholder{Field test} & \placeholder{Error below threshold} & \placeholder{Telemetry plots} \\
+T-03 & \placeholder{Autonomous mission segment} & \placeholder{Flight test} & \placeholder{Task completion} & \placeholder{Flight logs/video} \\
+T-04 & \placeholder{FTS functional test} & \placeholder{Ground + tethered} & \placeholder{Safe termination} & \placeholder{Checklist/report} \\
+\bottomrule
+\end{longtable}
+
+% ==================================================
+% 11. References
+% ==================================================
+\section{References}
+\begin{enumerate}[leftmargin=1.5em]
+    \item \placeholder{Competition rulebook citation}
+    \item \placeholder{Airframe/avionics datasheets}
+    \item \placeholder{Relevant standards/regulations}
+    \item \placeholder{Key technical papers or manuals}
+\end{enumerate}
+
+% ==================================================
+% 12. Appendices (Optional)
+% ==================================================
+\section{Appendices (Optional)}
+\placeholder{Add only essential supporting material. Keep schematic/table pages within the allowed limit.}
+
+% Suggested appendix placeholders
+\subsection*{Appendix A: Detailed Schematics / Interface Tables (Optional)}
+\placeholder{Maximum recommended: up to 3 pages total for schematics and tables.}
+
+\subsection*{Appendix B: Extended Calculations (Optional)}
+\mechplaceholder
+
+\vfill
+\textbf{Page Budget Reminder:} Body of report should be \textbf{\(\leq 15\)} pages, plus up to \textbf{3} pages for schematics/tables.
+
+\end{document}
